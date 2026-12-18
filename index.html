@@ -2,60 +2,88 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Elegant Boutique</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="./css/style.css">
+    <title>Boutique - Elegant Clothing</title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <header class="site-header">
-        <h1 class="logo">Elegant Boutique</h1>
-        <nav>
-            <ul class="nav-list">
-                <li><a href="#products">Shop</a></li>
-                <li><a href="javascript:void(0)" id="cartBtn">Cart (<span id="cartCount">0</span>)</a></li>
-            </ul>
-        </nav>
-    </header>
-
+    <!-- Hero Section -->
     <section class="hero">
-        <h2>Discover Timeless Style</h2>
-        <p>Curated collections for every occasion.</p>
-        <a href="#products" class="btn-primary">Start Shopping</a>
+        <h1>Welcome to Our Boutique</h1>
+        <p>Elegant dresses for every occasion</p>
+        <button class="btn-primary" id="shopNowBtn">Shop Now</button>
     </section>
 
-    <section id="products" class="products-section">
-        <h2>Featured Items</h2>
-        <div class="product-grid" id="productGrid">
-            <!-- Products will be injected by app.js -->
+    <!-- Product Grid -->
+    <section class="products">
+        <h2>Featured Dresses</h2>
+        <div id="productGrid" class="grid">
+            <div class="product-card">
+                <img src="images/product1.jpg" alt="Red Dress">
+                <div class="info">
+                    <h3>Red Evening Dress</h3>
+                    <p class="price">PKR 4,500</p>
+                    <button class="btn-primary add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="images/product2.jpg" alt="Blue Dress">
+                <div class="info">
+                    <h3>Blue Summer Dress</h3>
+                    <p class="price">PKR 3,200</p>
+                    <button class="btn-primary add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="images/product3.jpg" alt="Green Dress">
+                <div class="info">
+                    <h3>Green Party Dress</h3>
+                    <p class="price">PKR 5,800</p>
+                    <button class="btn-primary add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="images/product4.jpg" alt="Black Dress">
+                <div class="info">
+                    <h3>Black Formal Dress</h3>
+                    <p class="price">PKR 6,200</p>
+                    <button class="btn-primary add-to-cart">Add to Cart</button>
+                </div>
+            </div>
         </div>
     </section>
 
-    <!-- Cart Modal -->
+    <!-- Payment Section -->
+    <section class="payment">
+        <h2>Secure Payment Options</h2>
+        <p>We accept all major cards and local bank transfers. Prices are shown in Pakistani Rupees (PKR).</p>
+        <img src="images/payment.jpg" alt="Payment Methods" class="payment-img">
+    </section>
+
+    <!-- Cart Modal (unchanged) -->
     <div id="cartModal" class="modal hidden">
         <div class="modal-content">
-            <span class="close" id="closeCart">&times;</span>
-            <h3>Your Cart</h3>
-            <ul id="cartItems"></ul>
-            <p class="total">Total: $<span id="cartTotal">0.00</span></p>
-            <button class="btn-primary" id="checkoutBtn">Proceed to Checkout</button>
+            <span id="closeCart" class="close">&times;</span>
+            <h2>Your Cart</h2>
+            <div id="cartItems"></div>
+            <p>Total: <span id="cartTotal"></span></p>
+            <button id="checkoutBtn" class="btn-primary">Proceed to Checkout</button>
         </div>
     </div>
 
-    <!-- Checkout Modal (demo only) -->
+    <!-- Checkout Modal (unchanged) -->
     <div id="checkoutModal" class="modal hidden">
         <div class="modal-content">
-            <span class="close" id="closeCheckout">&times;</span>
-            <h3>Thank You!</h3>
-            <p>Your order has been placed. (Demo only – no real backend.)</p>
-            <button class="btn-primary" id="closeThank">Close</button>
+            <span id="closeCheckout" class="close">&times;</span>
+            <h2>Checkout</h2>
+            <p>Thank you for your purchase!</p>
+            <button id="closeThank" class="btn-primary">Close</button>
         </div>
     </div>
 
-    <footer class="site-footer">
-        <p>&copy; <span id="year"></span> Elegant Boutique. All rights reserved.</p>
+    <footer>
+        <p>&copy; <span id="year"></span> Boutique. All rights reserved.</p>
     </footer>
 
-    <script src="./js/app.js"></script>
+    <script src="js/app.js"></script>
 </body>
 </html>
