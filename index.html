@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Elegant Boutique</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <h1 class="logo">Elegant Boutique</h1>
+        <nav>
+            <ul class="nav-list">
+                <li><a href="#products">Shop</a></li>
+                <li><a href="javascript:void(0)" id="cartBtn">Cart (<span id="cartCount">0</span>)</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h2>Discover Timeless Style</h2>
+        <p>Curated collections for every occasion.</p>
+        <a href="#products" class="btn-primary">Start Shopping</a>
+    </section>
+
+    <section id="products" class="products-section">
+        <h2>Featured Items</h2>
+        <div class="product-grid" id="productGrid">
+            <!-- Products will be injected by app.js -->
+        </div>
+    </section>
+
+    <!-- Cart Modal -->
+    <div id="cartModal" class="modal hidden">
+        <div class="modal-content">
+            <span class="close" id="closeCart">&times;</span>
+            <h3>Your Cart</h3>
+            <ul id="cartItems"></ul>
+            <p class="total">Total: $<span id="cartTotal">0.00</span></p>
+            <button class="btn-primary" id="checkoutBtn">Proceed to Checkout</button>
+        </div>
+    </div>
+
+    <!-- Checkout Modal (demo only) -->
+    <div id="checkoutModal" class="modal hidden">
+        <div class="modal-content">
+            <span class="close" id="closeCheckout">&times;</span>
+            <h3>Thank You!</h3>
+            <p>Your order has been placed. (Demo only – no real backend.)</p>
+            <button class="btn-primary" id="closeThank">Close</button>
+        </div>
+    </div>
+
+    <footer class="site-footer">
+        <p>&copy; <span id="year"></span> Elegant Boutique. All rights reserved.</p>
+    </footer>
+
+    <script src="./js/app.js"></script>
+</body>
+</html>
